@@ -20,7 +20,7 @@ h1 span { color:#E50914; }
 .stButton>button, .stDownloadButton>button { background:#E50914; color:#fff; border:0; border-radius:6px; font-weight:700; }
 .stButton>button:hover, .stDownloadButton>button:hover { background:#B20710; color:#fff; }
 </style>""")
-show('<div style="color:#E50914;font-weight:800;letter-spacing:.25em;font-size:.8rem">KUKU · AI MICRODRAMA TOOLKIT</div>')
+show('<div style="color:#E50914;font-weight:800;letter-spacing:.25em;font-size:.8rem">AI MICRODRAMA TOOLKIT</div>')
 st.markdown("# Continuity <span>Checker</span>", unsafe_allow_html=True)
 st.write("Catches script details that clash across episodes, so every AI-generated frames carry the contiguity. This tool finds those clashes before you generate and writes one fixed description for each character and prop.")
 
